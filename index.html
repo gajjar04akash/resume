@@ -1,169 +1,205 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<title>Page Title</title>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Akash Gajjar – Embedded BSP Engineer</title>
 <style>
-* {
-  box-sizing: border-box;
-}
-
-/* Style the body */
-body {
-  font-family: Arial, Helvetica, sans-serif;
-  margin: 0;
-}
-
-/* Header/logo Title */
-.header {
-  padding: 80px;
-  text-align: center;
-  background: #1abc9c;
-  color: white;
-}
-
-/* Increase the font size of the heading */
-.header h1 {
-  font-size: 40px;
-}
-
-/* Sticky navbar - toggles between relative and fixed, depending on the scroll position. It is positioned relative until a given offset position is met in the viewport - then it "sticks" in place (like position:fixed). The sticky value is not supported in IE or Edge 15 and earlier versions. However, for these versions the navbar will inherit default position */
-.navbar {
-  overflow: hidden;
-  background-color: #333;
-  position: sticky;
-  position: -webkit-sticky;
-  top: 0;
-}
-
-/* Style the navigation bar links */
-.navbar a {
-  float: left;
-  display: block;
-  color: white;
-  text-align: center;
-  padding: 14px 20px;
-  text-decoration: none;
-}
-
-
-/* Right-aligned link */
-.navbar a.right {
-  float: right;
-}
-
-/* Change color on hover */
-.navbar a:hover {
-  background-color: #ddd;
-  color: black;
-}
-
-/* Active/current link */
-.navbar a.active {
-  background-color: #666;
-  color: white;
-}
-
-/* Column container */
-.row {  
-  display: -ms-flexbox; /* IE10 */
-  display: flex;
-  -ms-flex-wrap: wrap; /* IE10 */
-  flex-wrap: wrap;
-}
-
-/* Create two unequal columns that sits next to each other */
-/* Sidebar/left column */
-.side {
-  -ms-flex: 30%; /* IE10 */
-  flex: 30%;
-  background-color: #f1f1f1;
-  padding: 20px;
-}
-
-/* Main column */
-.main {   
-  -ms-flex: 70%; /* IE10 */
-  flex: 70%;
-  background-color: white;
-  padding: 20px;
-}
-
-/* Fake image, just for this example */
-.fakeimg {
-  background-color: #aaa;
-  width: 100%;
-  padding: 20px;
-}
-
-/* Footer */
-.footer {
-  padding: 20px;
-  text-align: center;
-  background: #ddd;
-}
-
-/* Responsive layout - when the screen is less than 700px wide, make the two columns stack on top of each other instead of next to each other */
-@media screen and (max-width: 700px) {
-  .row {   
-    flex-direction: column;
-  }
-}
-
-/* Responsive layout - when the screen is less than 400px wide, make the navigation links stack on top of each other instead of next to each other */
-@media screen and (max-width: 400px) {
-  .navbar a {
-    float: none;
-    width: 100%;
-  }
+:root{color-scheme:light;--bg:#fff;--ink:#1d2526;--muted:#5a6668;--line:#d5dddc;--accent:#0f7a66}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#151a1b;--ink:#e4eae9;--muted:#9eabac;--line:#313a3b;--accent:#3fd0b0}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 "Source Sans 3","Segoe UI",Arial,sans-serif}
+main{max-width:860px;margin:0 auto;padding:40px 24px}
+header{border-bottom:3px solid var(--accent);padding-bottom:18px}
+h1{font-size:38px;line-height:1.1;margin:0 0 4px}
+header p{margin:4px 0}
+a{color:var(--accent)}
+.contact{display:flex;flex-wrap:wrap;gap:4px 22px}
+h2{font-size:21px;color:var(--accent);margin:30px 0 12px;border-bottom:1px solid var(--line);padding-bottom:4px}
+.job{display:grid;grid-template-columns:150px 1fr;gap:18px;margin-bottom:20px}
+.when{color:var(--muted)}
+h3{font-size:17px;margin:0}
+.role{margin:0;color:var(--muted)}
+ul{margin:6px 0 0;padding-left:18px}
+li{margin-bottom:2px}
+dl{display:grid;grid-template-columns:150px 1fr;gap:6px 18px;margin:0}
+dt{font-weight:700}dd{margin:0}
+@media (max-width:600px){.job,dl{grid-template-columns:1fr;gap:4px}dd{margin-bottom:8px}h1{font-size:30px}}
+@media print{
+:root{color-scheme:light;--bg:#fff;--ink:#000;--muted:#444;--line:#ccc;--accent:#0f6655}
+@page{size:A4;margin:14mm}
+body{font-size:10.5pt}main{padding:0;max-width:none}
+h2,h3{break-after:avoid}li{break-inside:avoid}
+.job{grid-template-columns:120px 1fr}
 }
 </style>
 </head>
 <body>
+<main>
+<header>
+<h1>Akash Gajjar</h1>
+<p><strong>Embedded BSP Engineer</strong></p>
+<p>12+ years of experience in embedded Linux/RTOS and firmware development</p>
+<p class="contact">
+<a href="mailto:gajjar04akash@gmail.com">gajjar04akash@gmail.com</a>
+<a href="tel:+919724719708">+91 97247 19708</a>
+<a href="https://www.linkedin.com/in/gajjar04akash/">linkedin.com/in/gajjar04akash</a>
+</p>
+</header>
 
-<div class="header">
-  <h1>Welcome to Akash Gajjar blogs</h1>
-  <p>A <b>responsive</b> website created by me for embedded system.</p>
+<h2>Skills</h2>
+<dl>
+<dt>Display and graphics</dt><dd>DRM/KMS, libdrm, MIPI DSI, LVDS, HDMI, Mesa Gallium, OpenGL ES 2.0, OpenWF, LVGL</dd>
+<dt>Platforms</dt><dd>Snapdragon, RISC-V, Rockchip, i.MX, ExynosAuto, TI Jacinto</dd>
+<dt>OS and boot</dt><dd>Linux, Zephyr, FreeRTOS, QNX, Android Wear OS, Xen, U-Boot, Yocto, Buildroot</dd>
+<dt>Tools and languages</dt><dd>C, shell, Git, Lauterbach T32, GStreamer</dd>
+</dl>
+
+<h2>Experience</h2>
+
+<section class="job">
+<div class="when">Sep 2022 – present</div>
+<div>
+<h3>Qualcomm India Pvt Ltd, Hyderabad</h3>
+<p class="role">Senior Team Lead, Display Team (Mobile Chipset)</p>
+<ul>
+<li>Perform post-silicon bring-up of Qualcomm next-generation chipsets.</li>
+<li>Proficient in both video mode and command mode display panels.</li>
+<li>Successfully commercialized flagship modem processors from the display driver team for 8550/8650/8750 (Snapdragon 8 Gen 1/2/3).</li>
+<li>Own the OpenWF spec driver layer of the Cortex-M55 LVGL graphics stack on Zephyr, enabling an Always-On Display use case on the Snapdragon SW6100 watch chipset.</li>
+<li>Key contributor to the proprietary QDL layer for Virtio/OpenAMP multicore communication between Android Wear OS and Zephyr RTOS.</li>
+<li>Resolved concurrency and stability issues in IoT display chipsets.</li>
+<li>Identified a silicon-level bug and organized meetings with the hardware team to drive its resolution.</li>
+<li>Skilled in live debugging and crash dump analysis with Lauterbach T32.</li>
+<li>Drove bring-up for mid-tier and value-tier chipsets (Snapdragon 7 Gen 1/2/3).</li>
+<li>Resolved multiple stability and customer issues in the Qualcomm display driver.</li>
+<li>Implemented MRR feature support for VHM/LTPO display panels.</li>
+<li>Identified and fixed memory and concurrency issues in the display driver.</li>
+<li>Led Trusted OS bring-up on mid-tier and value-tier platforms.</li>
+</ul>
 </div>
+</section>
 
-<div class="navbar">
-  <a href="#" class="active">Home</a>
-  <a href="#">Link</a>
-  <a href="#">Link</a>
-  <a href="#" class="right">Link</a>
+<section class="job">
+<div class="when">Apr 2020 – Sep 2022</div>
+<div>
+<h3>OpenFive (a SiFive company), Pune</h3>
+<p class="role">Senior Software Engineer II, Linux Device Driver Developer</p>
+<ul>
+<li>Led pre-silicon to post-silicon bring-up.</li>
+<li>Managed the multimedia domain for SiFive’s in-house RISC-V SoC.</li>
+<li>Developed a DRM/KMS driver from scratch for a 4K display controller with 32/24/16 bpp support (upstream pending).</li>
+<li>Brought up LVDS/MIPI panels (FT8716/OTM8009*).</li>
+<li>Integrated the Imagination Rogue GE8300 GPU driver development kit with the DRM/KMS driver on the world’s first AI RISC-V chip.</li>
+<li>Added vblank IRQ support in the display controller for GPU integration.</li>
+<li>Developed graphics demos and integrated the X Window System in the Yocto build.</li>
+<li>Strong understanding of DRM/KMS tools (modeset, kmstest), libdrm and API call flows.</li>
+<li>Led bring-up and integration of Chips&amp;Media 4K H.264/H.265 video codec and 8K JPEG codec drivers, and resolved address truncation issues in both.</li>
+<li>Integrated and configured GStreamer in Yocto.</li>
+<li>Brought up the DesignWare USB 3.0 multi-host and OTG driver in Linux.</li>
+<li>Resolved L2 cache coherency issues for USB 3.0 and GPU IP.</li>
+<li>Built a video pipeline demo: USB camera capture to video decode to display output.</li>
+<li>Hands-on hardware and schematic analysis.</li>
+<li>Designed and implemented a BSP development workflow.</li>
+</ul>
 </div>
+</section>
 
-<div class="row">
-  <div class="side">
-    <h2>About Me</h2>
-    <h5>Photo of me:</h5>
-    <div class="fakeimg" style="height:200px;">Image</div>
-    <p>Some text about me in culpa qui officia deserunt mollit anim..</p>
-    <h3>More Text</h3>
-    <p>Lorem ipsum dolor sit ame.</p>
-    <div class="fakeimg" style="height:60px;">Image</div><br>
-    <div class="fakeimg" style="height:60px;">Image</div><br>
-    <div class="fakeimg" style="height:60px;">Image</div>
-  </div>
-  <div class="main">
-    <h2>TITLE HEADING</h2>
-    <h5>Title description, Dec 7, 2017</h5>
-    <div class="fakeimg" style="height:200px;">Image</div>
-    <p>Some text..</p>
-    <p>Sunt in culpa qui officia deserunt mollit anim id est laborum consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco.</p>
-    <br>
-    <h2>TITLE HEADING</h2>
-    <h5>Title description, Sep 2, 2017</h5>
-    <div class="fakeimg" style="height:200px;">Image</div>
-    <p>Some text..</p>
-    <p>Sunt in culpa qui officia deserunt mollit anim id est laborum consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco.</p>
-  </div>
+<section class="job">
+<div class="when">Sep 2017 – Apr 2020</div>
+<div>
+<h3>Mentor Graphics India Pvt Ltd, Noida</h3>
+<p class="role">Software Engineer, Automotive BSP Development</p>
+<ul>
+<li>HDMI/DSI/CSI device bring-up and driver development.</li>
+<li>ExynosAuto 9 integration, Yocto BSP porting, and Linux and QNX booting on a hypervisor (Daimler Mercedes-Benz IVI integration).</li>
+<li>i.MX8 Wi-Fi and Bluetooth BSP porting for an internal project.</li>
+<li>i.MX6 Quad BSP porting for a low-cost board (16 MB SPI NOR, 128 MB DDR, SquashFS), including SPI NOR bring-up and Yocto Sumo machine layer porting.</li>
+<li>SK54EC camera bring-up on an Allwinner Arm64 SoC; OV5640 (16-bit) and OV7670 (8-bit) bring-up.</li>
+<li>Firmware porting for TI Jacinto DRA7xx with Yocto.</li>
+<li>Booted two Linux kernels on an RK3399 board with the Xen hypervisor.</li>
+<li>Troubleshooting with CRO, external PWM generator and other instruments.</li>
+</ul>
 </div>
+</section>
 
-<div class="footer">
-  <h2>Footer</h2>
+<section class="job">
+<div class="when">Oct 2016 – Aug 2017</div>
+<div>
+<h3>Volansys Technologies Pvt Ltd, Ahmedabad</h3>
+<p class="role">Embedded Linux Engineer, BSP Development</p>
+<ul>
+<li>OVM7692 VGA MIPI camera driver development on i.MX7D.</li>
+<li>Low-power optimization on a custom i.MX7D/S board.</li>
+<li>Key member of the NXP Ultra Low Power Processor Early Access Program.</li>
+<li>Profiled Vivante GC3000 and GC200 3D and 2D GPUs.</li>
+<li>Integrated Yocto layers for GUI and X11 images.</li>
+<li>FreeRTOS application development on the i.MX7 heterogeneous multicore architecture, including HTTPS server and client integration.</li>
+<li>OPT3001 ambient light sensor driver and automatic brightness algorithm.</li>
+</ul>
 </div>
+</section>
 
+<section class="job">
+<div class="when">May 2015 – Aug 2016</div>
+<div>
+<h3>eInfochips Ltd, Ahmedabad</h3>
+<p class="role">Embedded Linux Engineer, BSP Development</p>
+<ul>
+<li>Developed and integrated embedded Linux for an IP camera product.</li>
+<li>Board bring-up, U-Boot, 2.6.37/3.x kernels, user space, UBIFS optimization, partitioning and device tree.</li>
+<li>Owned production firmware deployment, manufacturing flashing, and hardware and software validation.</li>
+<li>Integrated an open-source Wi-Fi driver module into the file system.</li>
+<li>Worked with C, shell, Buildroot, U-Boot and Git on OMAP2 DM8127 and PowerPC MPC8309 QUICC Engine processors.</li>
+<li>Implemented fail-safe U-Boot and CIFS/NFS remote share mounting.</li>
+<li>Embedded C, multithreading, synchronization and socket programming.</li>
+<li>Kernel timer PWM configuration and an IR-cut sysfs device driver.</li>
+<li>Implemented IP camera PTZ with an MSP430, including BSL flashing from the host processor.</li>
+<li>Products: Falcon-eye IP camera (Cedal, Saudi Arabia) and ATC engine board traffic controller (Siemens).</li>
+</ul>
+</div>
+</section>
+
+<section class="job">
+<div class="when">Mar 2014 – May 2015</div>
+<div>
+<h3>Matrix Comsec Pvt Ltd, Baroda</h3>
+<p class="role">Software Engineer, Linux/Networking</p>
+<ul>
+<li>Character driver development.</li>
+<li>Optimized boot time and system performance through kernel drivers and patching.</li>
+<li>Integrated Telnet, SSH, RP-PPPoE and L2TP services and assessed module feasibility.</li>
+<li>Played a key role in IPsec and SSL VPN feasibility, network testing and throughput measurement.</li>
+<li>Set up the development environment, UBIFS file system, factory restore and firmware upgrade.</li>
+</ul>
+</div>
+</section>
+
+<h2>Open-source contributions</h2>
+<ul>
+<li>20+ patches in the mainline Linux kernel.</li>
+<li>Upstream device tree support for Rockchip arm64 boards: RockPro64, ROCK Pi 4 and ROCK Pi S.</li>
+<li>U-Boot board maintainer for RockPro64, ROCK Pi 4, ROCK Pi S and ROCK 3A.</li>
+<li>Ported Ubuntu (MATE, 16.04, 18.04, 21.04) and Debian to Arm, Arm64 and RISC-V boards.</li>
+<li>Integrated the Mesa Gallium driver with mainline Linux 5.16.</li>
+<li>Rendered OpenGL ES 2.0 over HDMI at 16 ms per frame with about 5% CPU use.</li>
+<li>LPDDR4 memory bring-up for the open-source community, <a href="https://www.amarulasolutions.com/blog/mainline-rockchip-lpddr4-bring-up/">recognized by Amarula Solutions</a>.</li>
+</ul>
+
+<h2>Upstreaming to do</h2>
+<ul>
+<li>Digital Blocks DB9000 display engine DRM/KMS driver.</li>
+<li>XM91080a MIPI DSI panel driver.</li>
+<li><a href="https://github.com/PopcornComputer/PocketPC-Linux/blob/pocketpc-megouswip/drivers/gpu/drm/panel/panel-ft8716.c">Focaltech FT8716 MIPI DSI panel driver</a> for PocketPC, a pocket Linux computer.</li>
+<li>Part of the embedded software development for PocketPC.</li>
+</ul>
+
+<h2>Education</h2>
+<dl>
+<dt>2013</dt><dd>B.E. in Electronics and Communications, Government Engineering College, Patan (GTU), CGPA 7.23</dd>
+<dt>2010</dt><dd>Diploma in Electronics and Communications, Government Polytechnic College, Vadnagar (TEB), 75%</dd>
+<dt>2007</dt><dd>SSC, Gujarat State Board (GSHSEB), 75.23%</dd>
+</dl>
+</main>
 </body>
 </html>
